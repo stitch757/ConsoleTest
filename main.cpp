@@ -9,9 +9,9 @@ private:
 public:
 	void getInfo()
 	{
-		cout << "Имя: \n";
+		cout << "\nИмя: ";
 		cin >> name;
-		cout << "Возраст: \n";
+		cout << "\nВозраст: ";
 		cin >> age;
 		for (age; age < 0; age = 1);
 	}
