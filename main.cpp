@@ -22,6 +22,15 @@ public:
 	}
 };
 
+class Car
+{
+private:
+	unsigned short age;
+	string marka;
+public:
+	void getInfo();
+};
+
 int main(void)
 {
 	Human start;
