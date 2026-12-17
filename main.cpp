@@ -1,0 +1,30 @@
+#include <iostream>
+using namespace std;
+
+class Human
+{
+private:
+	unsigned short age;
+	string name;
+public:
+	void getInfo()
+	{
+		cout << "Имя: \n";
+		cin >> name;
+		cout << "Возраст: \n";
+		cin >> age;
+		for (age; age < 0; age = 1);
+	}
+	void showInfo()
+	{
+		cout << "\nИмя: " << name;
+		cout << "\nВозраст: " << age;
+	}
+};
+
+int main(void)
+{
+	Human start;
+	start.getInfo();
+	start.showInfo();
+}
